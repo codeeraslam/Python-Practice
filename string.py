@@ -122,7 +122,7 @@ print(len(text))
 # Question 3. Extract the word Python using slicing.
 # text = "I love Python"
 text1= "I Love Python"
-print(text1[-1:6])
+print(text1[-6:-1])
 
 
 
